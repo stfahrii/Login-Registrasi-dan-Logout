@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@color/og_background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Toolbar utama -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar_main"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@color/og_primary"
+        android:elevation="4dp" />
+
+    <!-- Bagian atas: ucapan selamat datang + tombol logout -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="12dp"
+        android:weightSum="2">
+
+        <TextView
+            android:id="@+id/tv_welcome"
+            android:layout_width="0dp"
+            android:layout_weight="1.5"
+            android:layout_height="wrap_content"
+            android:text="Selamat datang!"
+            android:textSize="18sp"
+            android:textColor="@color/og_text"
+            android:layout_marginEnd="8dp" />
+
+        <Button
+            android:id="@+id/btn_logout"
+            android:layout_width="0dp"
+            android:layout_weight="0.5"
+            android:layout_height="wrap_content"
+            android:text="Logout"
+            android:backgroundTint="@color/og_accent"
+            android:textColor="@android:color/white" />
+    </LinearLayout>
+
+    <!-- Bagian tombol tambah data -->
+    <LinearLayout
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="8dp"
+        android:layout_marginTop="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <Button
+            android:id="@+id/btn_add"
+            style="@style/OgButton"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="Buat Baru" />
+
+        <TextView
+            android:layout_marginStart="12dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Daftar Orang"
+            android:textSize="18sp"
+            android:textColor="@color/og_text"
+            android:layout_gravity="center_vertical" />
+    </LinearLayout>
+
+    <!-- ListView untuk daftar data -->
+    <ListView
+        android:id="@+id/list_people"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@color/og_muted"
+        android:dividerHeight="1dp"
+        android:padding="8dp" />
+
+</LinearLayout>

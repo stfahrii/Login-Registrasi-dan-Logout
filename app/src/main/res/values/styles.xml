@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.OsteriaGia" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/og_primary</item>
+        <item name="colorPrimaryVariant">@color/og_primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/og_accent</item>
+        <item name="android:statusBarColor">@color/og_primary_dark</item>
+        <item name="android:windowBackground">@color/og_background</item>
+        <item name="android:textColor">@color/og_text</item>
+        <item name="materialButtonStyle">@style/OgButton</item>
+    </style>
+
+    <style name="OgButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Osteria Gia palette: warm tan + olive + accent -->
+    <color name="og_background">#FAF6F0</color>     <!-- warm cream -->
+    <color name="og_primary">#8A5B2A</color>        <!-- deep brown -->
+    <color name="og_primary_dark">#5C3B1A</color>   <!-- darker -->
+    <color name="og_accent">#BFA06A</color>         <!-- muted gold -->
+    <color name="og_text">#2E2A26</color>
+    <color name="og_muted">#9E8F7B</color>
+    <color name="white">#FFFFFF</color>
+</resources>
